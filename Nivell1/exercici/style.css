@@ -1,0 +1,120 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    background-color: white;
+}
+
+.contenedor{
+    max-width: 1200px;
+    margin: 20px auto;
+}
+
+.bloque-superior{
+    background-color: black;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+
+
+.header{
+    background-color: blue;
+    padding: 25px;
+    margin-bottom: 25px;
+    display: flex;
+    gap: 30px;
+}
+
+.logo,
+.nav,
+.social {
+    background-color: salmon;
+    padding: 20px;
+    display: flex;
+}
+
+.logo{
+    flex: 1;
+}
+
+.nav{
+    flex: 3;
+}
+
+.social{
+    flex: 1;
+}
+
+.banner{
+    background-color: orange;
+    padding: 35px;
+    margin-bottom: 12px;
+}
+
+.banner div{
+    background-color: yellow;
+    padding: 30px;
+    font-size: 32px;
+    font-weight: bold;
+
+}
+
+.main {
+    background-color: black;
+    padding: 25px;
+    display: flex;
+    gap: 25px;   
+    margin-bottom: 25px;
+}
+
+.articles{
+    background-color: gray;
+    padding: 30px;
+    flex: 3;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+
+}
+
+.article{
+    background-color: blue;
+    padding: 25px;
+    flex: 1 1 calc(50% - 30px);
+}
+
+.navegacion{
+    background-color: lightblue;
+    padding: 25px;
+    flex: 1 1 100%;
+}
+
+.aside{
+    background-color: red;
+    padding: 30px;
+    flex: 1;
+}
+
+.publicidad{
+    background-color: orange;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+.footer{
+    background-color: black;
+    padding: 25px;
+}
+
+.footer div{
+    background-color: rgb(223, 223, 56);
+    padding: 25px;
+}
+
+
+
+
+
+
+
