@@ -123,6 +123,12 @@
     }
 }
 
+@media screen and (max-width: 480px){
+
+    .articles{
+    flex-direction: column;
+}
+}
 
 
 
