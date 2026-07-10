@@ -112,6 +112,16 @@
     padding: 25px;
 }
 
+@media screen and (max-width: 768px){
+
+    .header{
+        flex-direction: column;
+    }
+
+    .main{
+        flex-direction: column;
+    }
+}
 
 
 
