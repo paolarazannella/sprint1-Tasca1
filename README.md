@@ -1,5 +1,5 @@
-#Sprint 1 Tasca 1
-Create layouts (Desktop - Tablet and mobile)
+# Sprint 1 Tasca 1
+Create layouts: (Desktop - Tablet and mobile)
 
   ## Tecnologies
   - Frontend: HTML & CSS
